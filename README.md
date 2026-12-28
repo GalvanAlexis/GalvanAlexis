@@ -16,8 +16,8 @@ Me dedico a crear sistemas robustos y sencillos para usuarios sin conocimientos 
 
 ## Portafolio
 
-🌐 **[bladopc.vercel.app](https://bladopc.vercel.app/)** - Mi portafolio personal y proyectos recientes.
-🌐 **[AleCV.vercel.app](https://alecv.vercel.app/)** - Mi Biblioteca.
+- 🌐 **[bladopc.vercel.app](https://bladopc.vercel.app/)** - Mi portafolio personal y proyectos recientes.
+- 🌐 **[AleCV.vercel.app](https://alecv.vercel.app/)** - Mi Biblioteca.
 ## Contacto
 
 - 📧 **Email:** [alexisvladimirgalvan@gmail.com](mailto:alexisvladimirgalvan@gmail.com)
